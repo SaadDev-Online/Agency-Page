@@ -3,16 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital is a UI/UX design agency that takes products from concept to launch — design, build, and grow.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
     <link rel="stylesheet" href="style.css">
-    <title>Digital Agency</title>
+    <title>Digital — UI/UX Design Agency</title>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <nav>
         <div class="nav__header">
             <div class="nav__logo">
-                <a href="#">
-                    <img src="Assets/logo.png" alt="logo">
+                <a href="#home">
+                    <img src="Assets/logo.png" alt="Digital logo">
                     <span>Digital</span>
                 </a>
             </div>
@@ -21,47 +26,311 @@
             </div>
         </div>
         <ul class="nav__links" id="nav-links">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Designer</a></li>
-            <li><a href="#">Features</a></li>
-            <li><a href="#">News</a></li>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#contact" class="nav__cta">Start a project</a></li>
         </ul>
     </nav>
 
-    <header class="header__container">
-        <div class="header__image">
-            <img src="Assets/header.png" alt="header" />
-        </div>
-        <div class="header__content">
-            <h2>UI UX DESIGN Agency</h2>
-            <h1>
-                Make Digital<br /><span class="h1__span-1">Product</span>
-                <span class="h1__span-2">with our Agency</span>
-            </h1>
-            <p>
-              From concept to launch, our expert team is dedicated to delivering
-              exceptional solutions tailored to your needs. Let's bring your vision
-              to life and create something extraordinary together.
-            </p>
-            <div class="header__btn">
-                <button class="btn">Learn More</button>
+    <main id="main">
+        <header class="header__container" id="home">
+            <div class="header__glow" aria-hidden="true"></div>
+            <div class="header__image">
+                <svg class="header__blob" viewBox="0 0 507 507" aria-hidden="true">
+                    <path fill="url(#blobGradient)" d="M427.5,315Q407,380,346.5,411.5Q286,443,220,436Q154,429,105,384.5Q56,340,55,270Q54,200,90,141.5Q126,83,196,64Q266,45,330.5,76.5Q395,108,417.5,172Q440,236,427.5,315Z"/>
+                    <defs>
+                        <linearGradient id="blobGradient" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#FF3D68"/>
+                            <stop offset="100%" stop-color="#FFB648"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <img src="Assets/header.png" alt="Designer reviewing product work on a laptop" />
             </div>
-            <ul class="socials">
-                <li>
-                    <a href="#"><i class="ri-facebook-circle-fill"></i></a>
+            <div class="header__content">
+                <h2>UI/UX Design Agency</h2>
+                <h1>
+                    Make Digital<br /><span class="h1__span-1">Product</span>
+                    <span class="h1__span-2">with our Agency</span>
+                </h1>
+                <p>
+                  From concept to launch, our expert team is dedicated to delivering
+                  exceptional solutions tailored to your needs. Let's bring your vision
+                  to life and create something extraordinary together.
+                </p>
+                <div class="header__btn">
+                    <a href="#work" class="btn">See our work</a>
+                    <a href="#contact" class="btn btn--ghost">Learn more</a>
+                </div>
+                <ul class="socials">
+                    <li>
+                        <a href="#" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Twitter"><i class="ri-twitter-fill"></i></a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+                    </li>
+                </ul>
+                <div class="header__bar">
+                    Copyright © 2024 Saad Khan. All rights reserved.
+                </div>
+            </div>
+        </header>
+
+        <section class="stats" aria-label="Agency highlights">
+            <div class="stats__inner">
+                <div class="stat">
+                    <span class="stat__num">120+</span>
+                    <span class="stat__label">Products shipped</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num">98%</span>
+                    <span class="stat__label">Client retention</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num">8</span>
+                    <span class="stat__label">Years in business</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num">15</span>
+                    <span class="stat__label">Team specialists</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services" id="services">
+            <div class="section__head">
+                <h2 class="section__eyebrow">Services</h2>
+                <h3 class="section__title">Everything a product needs to<br class="lg-only"> go from idea to interface.</h3>
+            </div>
+            <ul class="service__list">
+                <li class="service__item">
+                    <i class="ri-shapes-line"></i>
+                    <div>
+                        <h4>UI/UX Design</h4>
+                        <p>Interfaces shaped by research, not guesswork — wireframes, prototypes, and pixel-perfect screens.</p>
+                    </div>
                 </li>
-                <li>
-                    <a href="#"><i class="ri-twitter-fill"></i></a>
+                <li class="service__item">
+                    <i class="ri-code-s-slash-line"></i>
+                    <div>
+                        <h4>Web Development</h4>
+                        <p>Fast, responsive builds on modern stacks, handed off clean and ready to scale.</p>
+                    </div>
                 </li>
-                <li>
-                    <a href="#"><i class="ri-youtube-fill"></i></a>
+                <li class="service__item">
+                    <i class="ri-brush-4-line"></i>
+                    <div>
+                        <h4>Branding</h4>
+                        <p>Identity systems — logo, type, color, voice — that hold up across every touchpoint.</p>
+                    </div>
+                </li>
+                <li class="service__item">
+                    <i class="ri-line-chart-line"></i>
+                    <div>
+                        <h4>Digital Marketing</h4>
+                        <p>Campaigns and content built around what your audience actually responds to.</p>
+                    </div>
+                </li>
+                <li class="service__item">
+                    <i class="ri-smartphone-line"></i>
+                    <div>
+                        <h4>Product Strategy</h4>
+                        <p>We help you decide what to build next, backed by data and market context.</p>
+                    </div>
+                </li>
+                <li class="service__item">
+                    <i class="ri-customer-service-2-line"></i>
+                    <div>
+                        <h4>Ongoing Support</h4>
+                        <p>Post-launch iteration, monitoring, and improvements — we stick around.</p>
+                    </div>
                 </li>
             </ul>
-            <div class="header__bar">
-                Copyright © 2024 Saad Khan. All rights reserved.
+        </section>
+
+        <section class="section work" id="work">
+            <div class="section__head">
+                <h2 class="section__eyebrow">Selected work</h2>
+                <h3 class="section__title">A few products we've helped<br class="lg-only"> take shape.</h3>
             </div>
+            <div class="work__list">
+                <article class="work__item">
+                    <div class="work__visual work__visual--a" aria-hidden="true">
+                        <div class="work__chrome">
+                            <span class="work__dot"></span><span class="work__dot"></span><span class="work__dot"></span>
+                            <span class="work__url">app.northbridge.bank/dashboard</span>
+                        </div>
+                        <div class="work__mock-head"><i class="ri-bar-chart-2-line"></i> Task completion time</div>
+                        <div class="work__bars">
+                            <div class="work__bar-col"><i style="height:70%"></i><span>Sign in</span></div>
+                            <div class="work__bar-col"><i style="height:40%"></i><span>Transfer</span></div>
+                            <div class="work__bar-col"><i style="height:55%"></i><span>Statements</span></div>
+                            <div class="work__bar-col"><i style="height:30%"></i><span>Support</span></div>
+                        </div>
+                        <span class="work__callout">−40% avg. task time</span>
+                    </div>
+                    <div class="work__info">
+                        <span class="work__tag">Fintech · Web App</span>
+                        <h4>Northbridge Banking</h4>
+                        <p>A redesigned dashboard that cut average task time by 40% for daily users. We simplified navigation around the four actions people took most and rebuilt the reporting views around real usage data.</p>
+                        <ul class="work__highlights">
+                            <li><i class="ri-timer-flash-line"></i> Faster daily workflows</li>
+                            <li><i class="ri-shield-check-line"></i> Rebuilt for compliance review</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="work__item work__item--reverse">
+                    <div class="work__visual work__visual--b" aria-hidden="true">
+                        <div class="work__chrome">
+                            <span class="work__dot"></span><span class="work__dot"></span><span class="work__dot"></span>
+                            <span class="work__url">loom.shop/checkout</span>
+                        </div>
+                        <div class="work__mock-head"><i class="ri-shopping-bag-3-line"></i> Cart (3 items)</div>
+                        <div class="work__rows">
+                            <div class="work__row"><span>Ceramic Vase</span><span>$42</span></div>
+                            <div class="work__row"><span>Linen Throw</span><span>$86</span></div>
+                            <div class="work__row work__row--total"><span>Total</span><span>$128</span></div>
+                        </div>
+                        <div class="work__cta-mock">Checkout <i class="ri-arrow-right-line"></i></div>
+                    </div>
+                    <div class="work__info">
+                        <span class="work__tag">E-commerce · Mobile</span>
+                        <h4>Loom Home Goods</h4>
+                        <p>A mobile-first storefront and checkout flow that lifted conversion by 22%. We cut the checkout down to two screens and moved shipping estimates up front, where drop-off used to happen.</p>
+                        <ul class="work__highlights">
+                            <li><i class="ri-line-chart-line"></i> +22% conversion</li>
+                            <li><i class="ri-smartphone-line"></i> Two-step mobile checkout</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="work__item">
+                    <div class="work__visual work__visual--c" aria-hidden="true">
+                        <div class="work__chrome">
+                            <span class="work__dot"></span><span class="work__dot"></span><span class="work__dot"></span>
+                            <span class="work__url">clearwell.care/book</span>
+                        </div>
+                        <div class="work__mock-head"><i class="ri-calendar-check-line"></i> Book an appointment</div>
+                        <div class="work__slots">
+                            <span class="work__slot">Today · 2:30 PM</span>
+                            <span class="work__slot work__slot--active">Tomorrow · 9:00 AM</span>
+                            <span class="work__slot">Fri · 11:15 AM</span>
+                        </div>
+                        <div class="work__cta-mock">Confirm booking <i class="ri-arrow-right-line"></i></div>
+                    </div>
+                    <div class="work__info">
+                        <span class="work__tag">Healthtech · Brand + Web</span>
+                        <h4>Clearwell Clinics</h4>
+                        <p>New identity and booking site that made patient sign-ups a two-minute job. Real-time slot availability and a shorter intake form replaced a phone-only booking process across five clinic locations.</p>
+                        <ul class="work__highlights">
+                            <li><i class="ri-time-line"></i> 2-minute booking</li>
+                            <li><i class="ri-building-2-line"></i> Live across 5 locations</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section process" id="process">
+            <div class="section__head">
+                <h2 class="section__eyebrow">Process</h2>
+                <h3 class="section__title">How a project moves through the studio.</h3>
+            </div>
+            <ol class="process__steps">
+                <li class="process__step">
+                    <span class="process__num">01</span>
+                    <h4>Discover</h4>
+                    <p>We learn your users, market, and goals before opening a design file.</p>
+                </li>
+                <li class="process__step">
+                    <span class="process__num">02</span>
+                    <h4>Design</h4>
+                    <p>Wireframes to high-fidelity screens, tested and refined with real feedback.</p>
+                </li>
+                <li class="process__step">
+                    <span class="process__num">03</span>
+                    <h4>Build</h4>
+                    <p>Engineers turn approved designs into fast, responsive, production-ready code.</p>
+                </li>
+                <li class="process__step">
+                    <span class="process__num">04</span>
+                    <h4>Launch</h4>
+                    <p>We ship, monitor, and stay on for the improvements that follow real usage.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section testimonials" id="testimonials">
+            <div class="section__head">
+                <h2 class="section__eyebrow">Testimonials</h2>
+                <h3 class="section__title">What clients say after we wrap.</h3>
+            </div>
+            <div class="testimonial__list">
+                <blockquote class="testimonial">
+                    <p>"They rebuilt our checkout in six weeks and conversion hasn't dipped since. The team asked better questions about our users than we did."</p>
+                    <footer><span class="testimonial__name">Amara Chen</span><span class="testimonial__role">Head of Product, Loom Home Goods</span></footer>
+                </blockquote>
+                <blockquote class="testimonial">
+                    <p>"Fast, direct, and genuinely good taste. We handed them a messy brief and got back something sharper than what we asked for."</p>
+                    <footer><span class="testimonial__name">Daniel Osei</span><span class="testimonial__role">Founder, Clearwell Clinics</span></footer>
+                </blockquote>
+                <blockquote class="testimonial">
+                    <p>"Our dashboard went from a support liability to something customers actually compliment. Worth every hour."</p>
+                    <footer><span class="testimonial__name">Priya Nair</span><span class="testimonial__role">CTO, Northbridge Banking</span></footer>
+                </blockquote>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="contact__inner">
+                <div class="contact__info">
+                    <h2 class="section__eyebrow">Contact</h2>
+                    <h3 class="section__title">Have a product in mind?<br class="lg-only"> Tell us about it.</h3>
+                    <p>Send a few details and we'll reply within one business day with next steps.</p>
+                    <ul class="contact__meta">
+                        <li><i class="ri-mail-line"></i> hello@digitalagency.com</li>
+                        <li><i class="ri-phone-line"></i> +1 (555) 012 0199</li>
+                        <li><i class="ri-map-pin-line"></i> Remote-first, worldwide</li>
+                    </ul>
+                    <ul class="socials socials--contact">
+                        <li><a href="#" aria-label="Facebook"><i class="ri-facebook-circle-fill"></i></a></li>
+                        <li><a href="#" aria-label="Twitter"><i class="ri-twitter-fill"></i></a></li>
+                        <li><a href="#" aria-label="YouTube"><i class="ri-youtube-fill"></i></a></li>
+                    </ul>
+                </div>
+                <form class="contact__form" id="contact-form">
+                    <div class="form__row">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form__row">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="you@company.com">
+                    </div>
+                    <div class="form__row">
+                        <label for="message">Project details</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Tell us what you're building"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--block">Send message</button>
+                    <p class="form__status" id="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <div class="nav__logo">
+                <img src="Assets/logo.png" alt="Digital logo">
+                <span>Digital</span>
+            </div>
+            <p class="header__bar">Copyright © 2024 Saad Khan. All rights reserved.</p>
         </div>
-    </header>
+    </footer>
 
     <script src="https://unpkg.com/scrollreveal"></script>
     <script src="main.js"></script>
